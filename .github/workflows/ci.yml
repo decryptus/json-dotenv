@@ -65,6 +65,7 @@ jobs:
           python -m pip install dist/*.whl
           json-dotenv set -f '' -k TEST -v ok
   tag:
+    timeout-minutes: 10
     outputs:
       publish: ${{ steps.release.outputs.publish }}
       sha: ${{ steps.release.outputs.sha }}
@@ -119,6 +120,7 @@ jobs:
           if-no-files-found: error
           retention-days: 7
   publish-pypi:
+    timeout-minutes: 10
     needs: build-pypi
     runs-on: ubuntu-latest
     environment:
