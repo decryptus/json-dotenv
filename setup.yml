@@ -1,6 +1,6 @@
 ---
 name: json-dotenv
-description: json-dotenv
+description: Read and transform .env files from the command line, with JSON output for scripts.
 author: Adrien Delle Cave
 author_email: pypi@doowan.net
 copyright: '2019-2026 Adrien Delle Cave'
