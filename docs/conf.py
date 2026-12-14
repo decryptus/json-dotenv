@@ -158,7 +158,7 @@ man_pages = [
 #  dir menu entry, description, category)
 texinfo_documents = [
     (master_doc, 'json-dotenv', u'json-dotenv Documentation',
-     author, 'json-dotenv', 'One line description of project.',
+     author, 'json-dotenv', 'Read and transform .env files from the command line, with JSON output for scripts.',
      'Miscellaneous'),
 ]
 
