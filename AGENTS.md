@@ -39,6 +39,9 @@
 - Preserve supported interpreter matrices. Changing runners requires an explicit
   decision and collection parity.
 
+Current project runner: `unittest` for `tests`
+(`python -m unittest discover -s tests -v`, as in `.github/workflows/ci.yml`).
+
 ## Separate user and contributor documentation
 
 - Maintain two distinct entry points and tables of contents: user documentation
