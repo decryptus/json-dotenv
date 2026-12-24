@@ -135,8 +135,9 @@ publisher with these exact values:
 | Workflow filename | `ci.yml` |
 | Environment | `pypi` |
 
-To publish the existing `v0.1.0` tag or retry a release, open **Actions → Tests,
-version tag and PyPI → Run workflow**, select `master` and enter the tag. The
+To retry the publication of an existing tag (`v0.1.0` is already on PyPI),
+open **Actions → Tests, version tag and PyPI → Run workflow**, select `master`
+and enter the tag. The
 selected tag must belong to master's history and match its version files. With
 no tag input, a manual run follows the normal automatic version selection.
 
