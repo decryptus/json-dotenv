@@ -6,7 +6,7 @@ The input file is unchanged unless explicitly selected as the output.
 
 ## Install
 
-Requires Python 3.10 or newer, on Unix-like systems.
+Requires Python 3.11 or newer, on Unix-like systems.
 
 ```sh
 pip install json-dotenv
@@ -109,7 +109,7 @@ python -m unittest discover -s tests -v
 python -m build
 ```
 
-CI tests Python 3.10–3.14 and builds the source distribution and wheel.
+CI tests Python 3.11–3.14 and builds the source distribution and wheel.
 To release, update `VERSION`, `RELEASE`, `setup.yml`, `bin/json-dotenv`'s
 `__version__`, and `CHANGELOG` together, then merge into `master`.
 After successful tests, GitHub Actions creates `vX.Y.Z` at that commit.
