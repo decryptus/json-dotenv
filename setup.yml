@@ -9,12 +9,17 @@ version: '0.1.0'
 license: License GPL-3
 url: https://github.com/decryptus/json-dotenv
 python_requires:
-  - '>=3.10'
+  - '>=3.11'
 classifiers:
   - 'License :: OSI Approved :: GNU General Public License v3 (GPLv3)'
   - 'Natural Language :: English'
   - 'Operating System :: Unix'
   - 'Programming Language :: Python'
   - 'Programming Language :: Python :: 3'
+  - 'Programming Language :: Python :: 3 :: Only'
+  - 'Programming Language :: Python :: 3.11'
+  - 'Programming Language :: Python :: 3.12'
+  - 'Programming Language :: Python :: 3.13'
+  - 'Programming Language :: Python :: 3.14'
   - 'Topic :: Terminals'
   - 'Topic :: Utilities'
